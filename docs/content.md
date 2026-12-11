@@ -75,7 +75,7 @@ the notice by themselves when `lang` is not `en`.
 Put the PDF in `assets/pdfs/<same-topic>/` and embed it:
 
 ```liquid
-{% include pdf-viewer.html file="/assets/pdfs/cdi_one/functions_introduction.pdf" height="800px" %}
+{% include pdf-viewer.html file="/assets/pdfs/calculus_one/functions_introduction.pdf" height="800px" %}
 ```
 
 Nothing links the `.md` and its PDF except this path, and their names do not always match: when renaming or moving

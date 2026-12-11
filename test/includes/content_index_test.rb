@@ -7,7 +7,7 @@ class ContentIndexTest < Minitest::Test
 
   ITEMS = [
     { title: "Pre Calculus - List One", url: "/annotations/pre_calculus/list-one/", date: Time.utc(2026, 3, 22),
-      categories: ["Mathematics"], tags: ["Pre Calculus", "CDI one"] },
+      categories: ["Mathematics"], tags: ["Pre Calculus", "Calculus One"] },
     { title: "Zero Copy", url: "/posts/2024/09/07/zero-copy/", date: Time.utc(2024, 9, 7),
       categories: ["Computer Science"], tags: [] },
     { title: "No taxonomy", url: "/books/no-taxonomy/", date: Time.utc(2025, 1, 2) }
@@ -47,7 +47,7 @@ class ContentIndexTest < Minitest::Test
   def test_search_text_is_lowercase_and_contains_title_date_categories_and_tags
     search = entries(render).fetch(0)["data-search"]
 
-    assert_equal "pre calculus - list one march 22, 2026 mathematics pre calculus cdi one", search
+    assert_equal "pre calculus - list one march 22, 2026 mathematics pre calculus calculus one", search
   end
 
   def test_search_text_for_items_without_categories_or_tags

@@ -5,7 +5,7 @@ require_relative "../test_helper"
 class PdfViewerTest < Minitest::Test
   include HtmlTesting
 
-  FILE = "/assets/pdfs/cdi_one/functions_introduction.pdf"
+  FILE = "/assets/pdfs/calculus_one/functions_introduction.pdf"
 
   def test_defaults
     html = render_include("pdf-viewer.html", file: FILE)
@@ -51,9 +51,9 @@ class PdfViewerTest < Minitest::Test
   end
 
   def test_title_defaults_to_the_page_title
-    html = render_include("pdf-viewer.html", { file: FILE }, page: { title: "CDI one - Limits" })
+    html = render_include("pdf-viewer.html", { file: FILE }, page: { title: "Calculus One - Limits" })
 
-    assert_equal "CDI one - Limits", tags(html, "object").fetch(0)["aria-label"]
+    assert_equal "Calculus One - Limits", tags(html, "object").fetch(0)["aria-label"]
   end
 
   def test_english_text_is_marked_as_english_on_pages_in_other_languages
