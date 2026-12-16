@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Cantor's diagonal argument"
-date:   2026-12-18 01:30:00
+date:   2026-12-16 01:30:00
 categories: ["Mathematics"]
 tags: ["Algebra"]
 lang: pt-BR
